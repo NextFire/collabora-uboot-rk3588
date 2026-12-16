@@ -1,0 +1,9 @@
+{
+  "features": {
+    "ghcr.io/devcontainers-extra/features/git-lfs:1": {
+      "version": "1.0.3",
+      "resolved": "ghcr.io/devcontainers-extra/features/git-lfs@sha256:078d6fa43350ec0c2142fe3e3e432b4e0d2bab82c99ccee7206e8c7589e5bf62",
+      "integrity": "sha256:078d6fa43350ec0c2142fe3e3e432b4e0d2bab82c99ccee7206e8c7589e5bf62"
+    }
+  }
+}
